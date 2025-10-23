@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Método do Moreira</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      background: linear-gradient(135deg, #2b1055, #7597de);
+      color: white;
+      text-align: center;
+      overflow: hidden;
+    }
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 2rem;
+      letter-spacing: 2px;
+      text-shadow: 0 0 10px rgba(255,255,255,0.3);
+    }
+    .btn {
+      display: block;
+      border: none;
+      padding: 15px 40px;
+      border-radius: 50px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      margin: 10px auto;
+      width: 250px;
+      color: white;
+      font-weight: 600;
+    }
+    .discord { background: #5865F2; box-shadow: 0 0 20px rgba(88,101,242,0.4); }
+    .whatsapp { background: #25D366; box-shadow: 0 0 20px rgba(37,211,102,0.4); }
+    .instagram { background: linear-gradient(45deg, #fd1d1d, #833ab4, #fcb045); box-shadow: 0 0 20px rgba(253,29,29,0.4); }
+    .pc { background: #ffb400; box-shadow: 0 0 20px rgba(255,180,0,0.4); }
+    .mobile { background: #1DB954; box-shadow: 0 0 20px rgba(29,185,84,0.4); }
+    .btn:hover { transform: scale(1.05); opacity: 0.9; }
+    footer {
+      position: absolute;
+      bottom: 15px;
+      width: 100%;
+      text-align: center;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <h1>Método do Moreira</h1>
+
+  <button class="btn discord" onclick="abrir()">Entrar pelo Discord</button>
+  <button class="btn whatsapp" onclick="abrir()">Entrar pelo Zap Zap</button>
+  <button class="btn instagram" onclick="abrir()">Entrar pelo Insta</button>
+  <button class="btn pc" onclick="abrir()">Entrar pelo PC</button>
+  <button class="btn mobile" onclick="abrir()">Entrar pelo Celular</button>
+
+  <footer>© 2025 Método do Moreira</footer>
+
+  <script>
+    function abrir() {
+      window.location.href = "https://www.roblox.com/share?code=5d5b4848d64f294b8e35331332b587b0&type=Server";
+    }
+  </script>
+</body>
+</html>
